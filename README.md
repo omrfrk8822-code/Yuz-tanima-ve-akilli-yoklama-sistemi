@@ -1,10 +1,11 @@
 # 🎯 Face Tracking & Attendance System
 
-> **AI destekli** gerçek zamanlı yüz tanıma ve otomatik yoklama takip sistemi.
+> Gerçek zamanlı yüz tanıma ve otomatik yoklama takip sistemi.
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue?style=flat-square&logo=python)
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.x-green?style=flat-square&logo=opencv)
 ![SQLite](https://img.shields.io/badge/SQLite-Database-orange?style=flat-square&logo=sqlite)
+![Built with Amazon Q](https://img.shields.io/badge/Built%20with-Amazon%20Q%20Developer-orange?style=flat-square&logo=amazonaws)
 ![AI Powered](https://img.shields.io/badge/AI-Powered-purple?style=flat-square&logo=amazonaws)
 
 ---
@@ -12,6 +13,12 @@
 ## 🤖 AI Destekli Geliştirme
 
 Bu proje, **Amazon Q Developer** yapay zeka asistanı ile birlikte geliştirilmiştir. Kodun mimarisi, veritabanı yapısı, arayüz tasarımı ve yüz tanıma algoritmasının entegrasyonu süreçlerinde AI destekli geliştirme yöntemleri kullanılmıştır. Bu sayede daha temiz, daha güvenli ve daha sürdürülebilir bir kod tabanı elde edilmiştir.
+
+---
+
+## 🛠️ Geliştirme Süreci
+
+Bu proje **Amazon Q Developer** kullanılarak geliştirilmiştir. Kod yazımı, hata ayıklama ve mimari kararlar sürecinde Amazon Q Developer'dan yararlanılmıştır. Tüm kod insan tarafından gözden geçirilmiş ve test edilmiştir.
 
 ---
 
@@ -129,6 +136,7 @@ face-tracking-attendance/
 | Tkinter | Masaüstü GUI |
 | SQLite3 | Yoklama veritabanı |
 | Pillow | Görüntü işleme |
+| Amazon Q Developer | Geliştirme sürecinde kullanılan AI asistanı |
 | Amazon Q Developer | AI destekli geliştirme |
 
 ---
