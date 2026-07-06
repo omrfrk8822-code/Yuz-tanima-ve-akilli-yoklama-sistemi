@@ -1,0 +1,7 @@
+dataset/
+people_photos/
+trainer.yml
+labels.pickle
+attendance.db
+*.pyc
+__pycache__/
