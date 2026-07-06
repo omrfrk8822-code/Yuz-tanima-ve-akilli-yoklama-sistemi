@@ -73,7 +73,7 @@ pip install opencv-contrib-python Pillow numpy
 ### 2. Repoyu Klonla
 
 ```bash
-git clone https://github.com/kullanici-adi/face-tracking-attendance.git
+git clone https://github.com/omrfrk8822-code/Yuz-tanima-ve-akilli-yoklama-sistemi.git
 cd face-tracking-attendance
 ```
 
